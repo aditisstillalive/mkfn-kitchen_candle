@@ -13,11 +13,11 @@ CAP = 1000
 LIQUID_DENSITY = 0.86  # g/ml, melted soy/coconut container wax
 
 # Public notes only, as generic candle-safe fragrance oils; shares of the blend.
-NOTES = [("mahogany", 0.36), ("black teakwood", 0.28), ("dark oak", 0.22), ("frosted lavender", 0.14)]
+NOTES = [("rich mahogany", 0.36), ("black teakwood", 0.28), ("dark oak", 0.22), ("frosted lavender", 0.14)]
 
 # name, wax, max load, load, vessel label, brim ml, inner diameter cm, wick, melt C, pour C, cure days
 BUILDS = [
-    ("soy tumbler", "464 soy wax", 0.10, 0.08, "260 ml straight glass tumbler", 260, 7.5, "ECO 10", 85, 57, 14),
+    ("soy tumbler", "464 soy wax", 0.10, 0.08, "260 ml candle-safe glass jar", 260, 7.5, "ECO 10", 85, 57, 14),
     ("coco tin", "coconut-soy wax", 0.12, 0.10, "170 ml tin", 170, 7.0, "CD 8", 82, 60, 10),
     ("travel tin", "464 soy wax", 0.10, 0.08, "120 ml tin", 120, 6.0, "ECO 4", 85, 57, 14),
     ("wood wick", "464 soy wax", 0.10, 0.08, "260 ml glass", 260, 7.5, "wood 0.03 in x 0.5 in", 85, 57, 14),
@@ -83,10 +83,10 @@ def render(b):
         f"Weigh: {wax} g {wax_kind} + {fo} g oil ({load:.0%} of wax) = {blend}. "
         f"Woods carry {woods}%, so lavender stays a cool top note.\n"
         f"Wick: {wick}, pre-tabbed, sized for {dia:g} cm. Tools: scale, thermometer, pouring jug, pan.\n"
-        f"1. Glue the wick tab to the centre of a clean, dry jar.\n"
+        f"1. Stick the wick tab (wick sticker) to the centre of a clean, dry jar.\n"
         f"2. Melt the wax in the jug over simmering water to {melt} C ({f(melt)} F).\n"
         f"3. Off the heat, add all {fo} g oil; stir slowly 2 min.\n"
-        f"4. Cool to {pour} C ({f(pour)} F); pour slowly to 1 cm below the rim; hold the wick upright with a clothes peg.\n"
+        f"4. Cool to {pour} C ({f(pour)} F); pour slowly to 1 cm below the rim; hold the wick upright with a peg over a skewer.\n"
         f"5. Set 24 h untouched; trim the wick to 6 mm.\n"
         f"6. Cure lidded {cure} days. First burn 3 h, until the melt pool reaches the glass.\n"
         f"Safety: stop burning when 13 mm of wax is left; below that the glass base overheats and can crack."
